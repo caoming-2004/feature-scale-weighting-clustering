@@ -1,0 +1,18 @@
+# Python and local environments
+__pycache__/
+*.py[cod]
+.venv/
+.conda/
+.pytest_cache/
+.ruff_cache/
+.coverage
+
+# Local experiment outputs
+/outputs/
+
+# Editors and OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+desktop.ini
